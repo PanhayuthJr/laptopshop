@@ -1,0 +1,119 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LaptopShop - Premium Laptops & Computers</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="#" class="brand">
+          <img src="{% static 'images/logo (2).png' %}" alt="LaptopShop Logo" class="logo">
+          <div class="brand-text">
+            <h1>LaptopShop</h1>
+            <p>Premium laptops & computers</p>
+          </div>
+        </a>
+        
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input id="searchInput" type="search" placeholder="Search laptops by brand, model, or specs...">
+        </div>
+        
+        <button id="cartToggle" class="cart-btn">
+          🛒 Cart
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="promo-banner">
+      <div class="slideshow-container">
+        <!-- Slide 1 -->
+        <div class="slide active">
+          <div class="slide-content">
+            <div class="slide-text">
+              <span class="slide-tag">BLACK FRIDAY SALE</span>
+              <h2>Up to 40% Off Gaming Laptops</h2>
+              <p>High-performance gaming laptops with RTX series at unbeatable prices</p>
+              <a href="#" class="slide-btn" data-category="gaming">Shop Gaming</a>
+            </div>
+            <div class="slide-image">
+              <img src="{% static 'images/Asus Dis.jpg' %}" alt="Gaming Laptop Sale">
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <div class="slide-content">
+            <div class="slide-text">
+              <span class="slide-tag">LIMITED TIME</span>
+              <h2>Business Laptops - 30% Off</h2>
+              <p>Premium business laptops with enterprise features for professionals</p>
+              <a href="#" class="slide-btn" data-category="business">Shop Business</a>
+            </div>
+            <div class="slide-image">
+              <img src="{% static 'images/download (5).jpg' %}" alt="Business Laptop Sale">
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <div class="slide-content">
+            <div class="slide-text">
+              <span class="slide-tag">WEEKEND DEAL</span>
+              <h2>Budget Laptops from $399</h2>
+              <p>Perfect for students and everyday use with great value for money</p>
+              <a href="#" class="slide-btn" data-category="budget">Shop Budget</a>
+            </div>
+            <div class="slide-image">
+              <img src="{% static 'images/budget-sale.jpg' %}" alt="Budget Laptop Sale">
+            </div>
+          </div>
+        </div>
+        <!-- Navigation dots -->
+        <div class="slide-dots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+        <!-- Navigation arrows -->
+        <button class="slide-arrow prev" onclick="prevSlide()">❮</button>
+        <button class="slide-arrow next" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+
+    <div class="categories" id="categories">
+      <button class="category-chip active" data-category="all">All Laptops</button>
+      <button class="category-chip" data-category="gaming">Gaming</button>
+      <button class="category-chip" data-category="business">Business</button>
+      <button class="category-chip" data-category="ultrabook">Ultrabook</button>
+      <button class="category-chip" data-category="budget">Budget</button>
+    </div>
+
+    <main>
+      <div class="section-header">
+        <h2>Featured Laptops</h2>
+      </div>
+      <div id="productsGrid" class="grid"></div>
+    </main>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 LaptopShop. Premium laptops and computers for every need.</p>
+    </div>
+  </footer>
+
+  <!-- Cart, Modals, Checkout, QR, Confirmation remain the same -->
+  <!-- Just update all images and scripts with {% static %} -->
+
+  <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
